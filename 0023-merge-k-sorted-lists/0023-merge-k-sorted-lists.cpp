@@ -6,7 +6,7 @@ class compare{
 };
 
 class Solution {
-public:
+    public:
     ListNode* mergeKLists(vector<ListNode*>& lists) {
         priority_queue<ListNode*, vector<ListNode*>, compare > minHeap;
         int k = lists.size();
