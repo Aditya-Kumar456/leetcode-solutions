@@ -27,10 +27,10 @@ public:
         priority_queue<node*, vector<node*>, compare>minHeap;
 
         for(int i = 0; i < k; i++){
-        int element = nums[i][0];
-        mini = min(mini, element);
-        maxi = max(maxi, element);
-        minHeap.push(new node(element, i, 0));
+            int element = nums[i][0];
+            mini = min(mini, element);
+            maxi = max(maxi, element);
+            minHeap.push(new node(element, i, 0));
         }
 
         int start = mini, end = maxi;
@@ -51,10 +51,8 @@ public:
                 minHeap.push(new node(nums[temp -> row][temp -> col + 1], temp -> row, temp -> col + 1));
             }
             else{
-                //delete temp;
                 break;
             }
-            //delete temp;
         }
         return {start, end};
     }
