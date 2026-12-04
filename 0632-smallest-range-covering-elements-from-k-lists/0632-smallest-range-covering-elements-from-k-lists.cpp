@@ -51,10 +51,10 @@ public:
                 minHeap.push(new node(nums[temp -> row][temp -> col + 1], temp -> row, temp -> col + 1));
             }
             else{
-                delete temp;
+                //delete temp;
                 break;
             }
-            delete temp;
+            //delete temp;
         }
         return {start, end};
     }
