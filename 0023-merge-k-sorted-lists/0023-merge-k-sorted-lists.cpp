@@ -1,45 +1,45 @@
 class compare{
     public:
-    bool operator()(ListNode *a, ListNode *b){
+    bool operator()(ListNode* a, ListNode* b){
         return a -> val > b -> val;
     }
 };
 
 class Solution {
-    public:
+public:
     ListNode* mergeKLists(vector<ListNode*>& lists) {
-        priority_queue<ListNode*, vector<ListNode*>, compare > minHeap;
-        int k = lists.size();
+        priority_queue<ListNode*, vector<ListNode*>, compare>minheap;
+        int k = lists.size();  
 
         if(k == 0){
             return NULL;
-        }
-    // step 1 : 
+        }      
+        // put first node of all list in minheap
         for(int i = 0; i < k; i++){
             if(lists[i] != NULL){
-                minHeap.push(lists[i]);
+                minheap.push(lists[i]);
             }
         }
 
         ListNode* head = NULL;
         ListNode* tail = NULL;
-        while(!minHeap.empty()){
-            ListNode* temp = minHeap.top();
-            minHeap.pop();
-        
+        while(!minheap.empty()){ 
+            ListNode* temp = minheap.top();
+            minheap.pop();
+
             if(temp -> next != NULL){
-                minHeap.push(temp -> next);
+                minheap.push(temp -> next);
             }
 
-            if(head == NULL){   // answer LL is empty
+            if(head == NULL){
                 head = temp;
                 tail = temp;
             }
-            else{           // inserted at linked list
+            else{
                 tail -> next = temp;
                 tail = temp;
             }
         }
-        return head; 
+        return head;
     }
 };
