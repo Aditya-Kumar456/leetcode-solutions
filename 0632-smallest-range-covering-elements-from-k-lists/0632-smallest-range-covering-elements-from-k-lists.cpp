@@ -1,11 +1,11 @@
-class node {
-public:
+class node{
+    public:
     int val;
     int row;
     int col;
 
-    node(int d, int r, int c) {
-        val = d;
+    node(int v, int r, int c){
+        val = v;
         row = r;
         col = c;
     }
@@ -21,34 +21,32 @@ class compare{
 class Solution {
 public:
     vector<int> smallestRange(vector<vector<int>>& nums) {
+        priority_queue<node*, vector<node*>, compare>minheap;
         int k = nums.size();
         int mini = INT_MAX;
         int maxi = INT_MIN;
-        priority_queue<node*, vector<node*>, compare>minHeap;
 
         for(int i = 0; i < k; i++){
             int element = nums[i][0];
             mini = min(mini, element);
             maxi = max(maxi, element);
-            minHeap.push(new node(element, i, 0));
+            minheap.push(new node(element, i, 0));
         }
 
         int start = mini, end = maxi;
-        while(!minHeap.empty()){
-            // mini fetch
-            node* temp = minHeap.top();
-            minHeap.pop();
-
+        while(!minheap.empty()){
+            node* temp = minheap.top();
+            minheap.pop();
+            // range or updation
             mini = temp -> val;
-            // range or answer updation
             if(maxi - mini < end - start){
                 start = mini;
                 end = maxi;
             }
-            // next element exists
-            if(temp -> col + 1 < nums[temp->row].size()){
+            // next element
+            if(temp -> col + 1 < nums[temp -> row].size()){
                 maxi = max(maxi, nums[temp -> row][temp -> col + 1]);
-                minHeap.push(new node(nums[temp -> row][temp -> col + 1], temp -> row, temp -> col + 1));
+                minheap.push(new node(nums[temp -> row][temp -> col + 1], temp -> row, temp -> col + 1));
             }
             else{
                 break;
@@ -57,3 +55,6 @@ public:
         return {start, end};
     }
 };
+
+
+
