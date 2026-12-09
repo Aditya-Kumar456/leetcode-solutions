@@ -6,12 +6,13 @@ public:
         int start = 0;
         int end = row * col - 1;
 
-        while(start <= end){
+        while( start <= end){
             int mid = start + (end - start) / 2;
             int element = matrix[mid / col][mid % col];
-            if(element == target){
+            if(target == element){
                 return 1;
             }
+
             if(element < target){
                 start = mid + 1;
             }
