@@ -6,11 +6,10 @@ public:
 
         while(start <= end){
             int mid = start + (end - start) / 2;
-
             if(nums[mid] == target){
                 return mid;
             }
-            // left part is sorted
+
             if(nums[start] <= nums[mid]){
                 if(target >= nums[start] && target < nums[mid]){
                     end = mid - 1;
@@ -19,7 +18,6 @@ public:
                     start = mid + 1;
                 }
             }
-            //right part is sorted
             else{
                 if(target > nums[mid] && target <= nums[end]){
                     start = mid + 1;
