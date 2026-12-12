@@ -4,7 +4,7 @@ public:
         int actualHours = 0;
         for(int x : piles){
             actualHours += x / mid; // hours
-            if(x % mid != 0){
+            if(x % mid != 0){  // remaining bananas to complete
                 actualHours++;
             }
         }
@@ -16,7 +16,7 @@ public:
         int end = *max_element(piles.begin(), piles.end());
 
         while(start < end){
-            int mid = start + (end - start) / 2;
+            int mid = start + (end - start) / 2; // per hours koko can eat
             if(canEatAll(piles, mid, h)){
                 end = mid;
             }
