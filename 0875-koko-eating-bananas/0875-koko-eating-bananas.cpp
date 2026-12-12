@@ -1,39 +1,29 @@
 class Solution {
 public:
-
-    int findMax(vector<int>& piles) {
-        int maxi = INT_MIN;
-        for(int i = 0; i < piles.size(); i++) {
-            maxi = max(maxi, piles[i]);
-        }
-        return maxi;
-    }
-
-    long long calculateTotalHour(vector<int>& piles, int hourly) {
-        long long totalHour = 0;
-        for(int i = 0; i < piles.size(); i++) {
-            totalHour += (piles[i] + 1LL * hourly - 1) / hourly;
-            if(totalHour > INT_MAX) {
-                return totalHour;
+    bool canEatAll(vector<int>& piles, int mid, int h){
+        int actualHours = 0;
+        for(int x : piles){
+            actualHours += x / mid; // hours
+            if(x % mid != 0){
+                actualHours++;
             }
         }
-        return totalHour;
+        return actualHours <= h;
     }
-
+    
     int minEatingSpeed(vector<int>& piles, int h) {
         int start = 1;
-        int end = findMax(piles);
-        while(start <= end) {
+        int end = *max_element(piles.begin(), piles.end());
+
+        while(start < end){
             int mid = start + (end - start) / 2;
-            long long totalHour = calculateTotalHour(piles, mid);
-            if(totalHour <= h) {
-                end = mid - 1;
+            if(canEatAll(piles, mid, h)){
+                end = mid;
             }
-            else {
+            else{
                 start = mid + 1;
             }
         }
-
         return start;
     }
 };
