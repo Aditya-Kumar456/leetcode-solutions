@@ -382,6 +382,7 @@ My LeetCode problem solutions
 | [0509-fibonacci-number](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2119-a-number-after-a-double-reversal](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2965-find-missing-and-repeated-values](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Newton's Method
 |  |
