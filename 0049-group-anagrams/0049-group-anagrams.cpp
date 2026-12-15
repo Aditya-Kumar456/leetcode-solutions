@@ -8,7 +8,7 @@ public:
         }
 
         string new_word = "";
-        for(int i=0; i<26; i++) {
+        for(int i = 0; i < 26; i++) {
             int freq = arr[i];
             if(freq > 0) {
                 new_word += string(freq, i + 'a');
@@ -17,8 +17,6 @@ public:
         return new_word;
     }
 
-
-     
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         int n = strs.size();
         unordered_map<string, vector<string>>mp;
