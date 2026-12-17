@@ -234,6 +234,7 @@ My LeetCode problem solutions
 | [2352-equal-row-and-column-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2965-find-missing-and-repeated-values](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -256,6 +257,7 @@ My LeetCode problem solutions
 | [1679-max-number-of-k-sum-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quicksort
 |  |
 | ------- |
@@ -391,6 +393,7 @@ My LeetCode problem solutions
 | [2119-a-number-after-a-double-reversal](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2965-find-missing-and-repeated-values](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Newton's Method
 |  |
 | ------- |
@@ -462,6 +465,7 @@ My LeetCode problem solutions
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0680-valid-palindrome-ii](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1382-balance-a-binary-search-tree](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
