@@ -8,10 +8,10 @@ public:
         }
         return true;
     }
-     
+    
     vector<int> findAnagrams(string s, string p) {
         vector<int>counter(26, 0);
-        //count the frequency of each chars in p
+        // count the each char in pattern
         for(int i = 0; i < p.length(); i++){
             char ch = p[i];
             counter[ch - 'a']++;
@@ -19,9 +19,9 @@ public:
 
         int i = 0;
         int j = 0;
-        vector<int>result;
         int k = p.length();
-        while(j < s.size()){
+        vector<int>result;
+        while(j < s.length()){
             counter[s[j] - 'a']--;
             if(j - i + 1 == k){
                 if(allZero(counter)){
