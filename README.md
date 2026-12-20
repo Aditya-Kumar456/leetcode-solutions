@@ -47,6 +47,7 @@ My LeetCode problem solutions
 | [0977-squares-of-a-sorted-array](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Tree
@@ -228,6 +229,7 @@ My LeetCode problem solutions
 | [1539-kth-missing-positive-number](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2187-minimum-time-to-complete-trips) |
@@ -258,6 +260,7 @@ My LeetCode problem solutions
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -475,6 +478,7 @@ My LeetCode problem solutions
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0680-valid-palindrome-ii](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1382-balance-a-binary-search-tree](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
