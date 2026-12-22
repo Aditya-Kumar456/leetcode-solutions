@@ -407,6 +407,7 @@ My LeetCode problem solutions
 | [0628-maximum-product-of-three-numbers](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1952-three-divisors](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1952-three-divisors) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2965-find-missing-and-repeated-values](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -623,10 +624,12 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1952-three-divisors) |
 ## Number Theory
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1952-three-divisors) |
 ## Primality Test
 |  |
 | ------- |
@@ -635,6 +638,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1952-three-divisors) |
 ## Prime Number Sieve
 |  |
 | ------- |
@@ -655,4 +659,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [3719-longest-balanced-subarray-i](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/3719-longest-balanced-subarray-i) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
