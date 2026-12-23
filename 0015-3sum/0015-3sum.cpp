@@ -1,6 +1,6 @@
 class Solution {
 public:
-    vector<vector<int>>result;
+    vector<vector<int>>ans;
     void twoSum(vector<int>& nums, int target, int i, int j){
         while(i < j){
             if(nums[i] + nums[j] < target){
@@ -10,7 +10,7 @@ public:
                 j--;
             }
             else{
-                //first we will remove duplicate from either end(i, j)
+                //first we will remove duplicate at either end (i, j).
                 while(i < j && nums[i] == nums[i + 1]){
                     i++;
                 }
@@ -19,24 +19,22 @@ public:
                     j--;
                 }
 
-                result.push_back({-target, nums[i], nums[j]});
+                ans.push_back({-target, nums[i], nums[j]});
                 i++;
                 j--;
             }
         }
     }
-    
+
     vector<vector<int>> threeSum(vector<int>& nums) {
         int n = nums.size();
 
         if(n < 3){
             return {};
         }
-
-        //result.clear();
-        //sort
+        // sort 
         sort(nums.begin(), nums.end());
-        //fixing one element : n1
+        // fixing one element = n1
         for(int i = 0; i <= n - 3; i++){
             if(i > 0 && nums[i] == nums[i - 1]){
                 continue;
@@ -45,6 +43,6 @@ public:
             int target = -n1;
             twoSum(nums, target, i + 1, n - 1);
         }
-        return result;
+        return ans;
     }
 };
