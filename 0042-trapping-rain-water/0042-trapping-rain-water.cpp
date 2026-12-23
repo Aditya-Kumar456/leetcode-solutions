@@ -1,6 +1,6 @@
 class Solution {
 public:
-    vector<int>getleftMaxArray(vector<int>& height, int n){
+    vector<int>getLeftMaxArray(vector<int>& height, int n){
         vector<int>leftMax(n);
 
         leftMax[0] = height[0];
@@ -10,7 +10,7 @@ public:
         return leftMax;
     }
 
-    vector<int>getrightMaxArray(vector<int>& height, int n){
+    vector<int>getRightMaxArray(vector<int>& height, int n){
         vector<int>rightMax(n);
 
         rightMax[n - 1] = height[n - 1];
@@ -18,12 +18,12 @@ public:
             rightMax[i] = max(rightMax[i + 1], height[i]);
         }
         return rightMax;
-    }
+    } 
 
     int trap(vector<int>& height) {
         int n = height.size();
-        vector<int>leftMax = getleftMaxArray(height, n);
-        vector<int>rightMax = getrightMaxArray(height, n);
+        vector<int>leftMax = getLeftMaxArray(height, n);
+        vector<int>rightMax = getRightMaxArray(height, n);
         int sum = 0;
 
         for(int i = 0; i < n; i++){
