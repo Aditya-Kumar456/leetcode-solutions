@@ -33,7 +33,7 @@ public:
             return {};
         }
 
-        result.clear();
+        //result.clear();
         //sort
         sort(nums.begin(), nums.end());
         //fixing one element : n1
