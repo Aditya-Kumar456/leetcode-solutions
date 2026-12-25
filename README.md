@@ -415,6 +415,7 @@ My LeetCode problem solutions
 | [0204-count-primes](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -677,4 +678,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1952-three-divisors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
