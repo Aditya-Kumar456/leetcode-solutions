@@ -6,17 +6,16 @@ public:
         int end = nums.size() - 1;
 
         while(mid <= end){
-            if(nums[mid] == 0){
-                swap(nums[start], nums[mid]);
-                start++;
+            if(nums[mid] == 1){
                 mid++;
             }
-            else if(nums[mid] == 1){
-                mid++;
-            }
-            else{
+            else if(nums[mid] == 2){
                 swap(nums[mid], nums[end]);
                 end--;
+            } else {
+                swap(nums[mid], nums[start]);
+                start++;
+                mid++;
             }
         }
     }
