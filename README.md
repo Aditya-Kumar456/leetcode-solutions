@@ -233,6 +233,7 @@ My LeetCode problem solutions
 | [0875-koko-eating-bananas](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [0985-sum-of-even-numbers-after-queries](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1004-max-consecutive-ones-iii](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/1329-sort-the-matrix-diagonally) |
@@ -476,6 +477,7 @@ My LeetCode problem solutions
 | ------- |
 | [0054-spiral-matrix](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0498-diagonal-traverse](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0498-diagonal-traverse) |
+| [0985-sum-of-even-numbers-after-queries](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2352-equal-row-and-column-pairs](https://github.com/Aditya-Kumar456/leetcode-solutions/tree/master/2352-equal-row-and-column-pairs) |
 ## Counting
