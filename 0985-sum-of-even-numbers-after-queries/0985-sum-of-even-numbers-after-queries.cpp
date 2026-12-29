@@ -5,7 +5,7 @@ public:
         int n = nums.size();
         int q = queries.size();
         int sumEven = 0;
-
+        // find first sum of even
         for(int &x : nums){
             if(x % 2 == 0){
                 sumEven += x;
